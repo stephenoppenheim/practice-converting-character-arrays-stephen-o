@@ -38,3 +38,5 @@ console.log("Encoded message three:", encodedMessage3);
 console.log();
 console.log("Encoded message four:", encodedMessage4);
 console.log();
+
+console.log("TEST NEW BRANCH!")
