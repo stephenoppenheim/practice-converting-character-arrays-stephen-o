@@ -40,3 +40,4 @@ console.log("Encoded message four:", encodedMessage4);
 console.log();
 
 console.log("TEST NEW BRANCH!")
+console.log("THIS IS A BRANCH OF A BRANCH!")
